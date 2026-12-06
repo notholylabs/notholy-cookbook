@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300" role="img" aria-label="NotHoly — uncensored and abliterated models for offensive security">
+  <rect width="1200" height="300" fill="#0B0C0E"/>
+  <rect x="0" y="0" width="1200" height="4" fill="#C8362B"/>
+  <text x="64" y="128" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="56" fill="#EDEDED" font-weight="700">NotHoly</text>
+  <text x="64" y="176" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" fill="#9A9A9E">uncensored &amp; abliterated models for offensive security</text>
+  <text x="64" y="230" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" fill="#6E6E72">pentest · bug bounty · red team · reverse engineering · malware analysis · OSINT</text>
+  <text x="64" y="262" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="16" fill="#6E6E72">api.notholy.com/v1 · OpenAI &amp; Anthropic compatible · MCP tools · notholy CLI</text>
+</svg>
